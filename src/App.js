@@ -4,6 +4,7 @@ import { Provider } from 'react-redux';
 import store from './Redux/store';
 import Product from './Component/Product';
 import Payloadaction from './Component/Payloadaction';
+import Imgcontainer from './Component/Imgcontainer';
 
 function App() {
   return (
@@ -11,7 +12,8 @@ function App() {
     <div className="App">
       {/* <Productcontainer></Productcontainer>
       <Product></Product> */}
-      <Payloadaction></Payloadaction>
+      {/* <Payloadaction></Payloadaction> */}
+      <Imgcontainer></Imgcontainer>
     </div>
     </Provider>
   );
