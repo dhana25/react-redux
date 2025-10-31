@@ -18,7 +18,7 @@ export const batreducer = (state = initBat,action) => {
     switch(action.type){
         case BUY_BAT: return {
             ...state,
-            noOfBat : state.noOfBat - 1
+            noOfBat : state.noOfBat - action.payload
         }
          default : return state
     }
